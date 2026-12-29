@@ -52,6 +52,8 @@ A production-grade API rate limiting gateway built with **Spring Boot 3, Redis, 
 | PRO | 1,000 | Small applications |
 | ENTERPRISE | 10,000 | Production workloads |
 
+Tier names are case-insensitive and default to FREE when left out. An unknown tier is rejected with 400 instead of being stored with a mismatched limit, and an unknown key id returns 404.
+
 ## How to Run
 
 ### Prerequisites
