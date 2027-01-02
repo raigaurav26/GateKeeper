@@ -89,7 +89,8 @@ App runs on `http://localhost:9090`
 ```
 POST /api/auth/login
 Body: {"username": "admin", "password": "admin123"}
-Returns: JWT token
+Returns: 200 with JWT token
+Errors:  400 if username or password is missing, 401 for a wrong username or password
 ```
 
 ### API Key Management (requires JWT)
